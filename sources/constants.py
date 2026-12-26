@@ -247,7 +247,7 @@ CONST = {
     "REPOSITORY": "https://github.com/ALBINPRAVEEN/JoinCaptchaBot",
 
     # Developer Donation address
-    "DEV_DONATION_ADDR": "https://albinpraveen.ml",
+    "DEV_DONATION_ADDR": "https://albinpraveen.com",
 
 
     # Bot version
